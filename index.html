@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ADS is a personal content automation application for managing and publishing the owner's Blogger posts through the Blogger API.">
+  <title>ADS | AI Content Automation Agent</title>
+  <style>
+    :root { color-scheme: light dark; font-family: system-ui, sans-serif; line-height: 1.65; }
+    body { margin: 0; background: #f5f7fa; color: #182335; }
+    main { max-width: 46rem; margin: 2rem auto; padding: 2rem; background: #fff; border: 1px solid #dce3eb; border-radius: 16px; overflow-wrap: anywhere; }
+    h1 { font-size: clamp(2rem, 6vw, 3rem); line-height: 1.15; margin-bottom: .5rem; }
+    h2 { font-size: 1.25rem; margin-top: 1.8rem; }
+    a { color: #1455a0; } a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+    .muted { color: #4b5c70; }
+    .notice { background: #eef4fa; padding: 1rem 1.25rem; border-radius: 8px; }
+    @media (max-width: 600px) { main { margin: 0; padding: 1.25rem; border: 0; border-radius: 0; } }
+    @media (prefers-color-scheme: dark) { body { background: #111827; color: #e5e7eb; } main { background: #1b2637; border-color: #39475a; } a { color: #9ec9ff; } .muted { color: #b8c4d5; } .notice { background: #25364c; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>ADS</h1>
+    <p class="muted">AI Content Automation Agent</p>
+    <p>ADS is a personal content automation application that helps its owner prepare, manage, and publish blog posts on Blogger.</p>
+    <nav aria-label="Main navigation"><a href="https://jimelez.github.io/gitopen/privacy.html">Privacy Policy / 개인정보처리방침</a></nav>
+  </header>
+  <section>
+    <h2>What ADS does</h2>
+    <ul>
+      <li>Prepares and manages content for the owner's blog.</li>
+      <li>Connects to the Blogger API to identify authorized blogs and manage posts.</li>
+      <li>Publishes content when the owner authorizes publication.</li>
+    </ul>
+  </section>
+  <section>
+    <h2>Why ADS requests Google access</h2>
+    <p>Google OAuth allows ADS to access the owner's authorized Blogger blogs and posts. This access is used for blog and post management, publication, and status checks. ADS does not request unrelated Google permissions for this integration.</p>
+    <p>OAuth tokens are stored on the owner's server, not on this public website. For details about data access, storage, use, sharing, and deletion, see the <a href="https://jimelez.github.io/gitopen/privacy.html">ADS Privacy Policy</a>.</p>
+  </section>
+  <section class="notice">
+    <h2>Personal-use application</h2>
+    <p>ADS is intended for its operator's own content automation. This public website provides application information and privacy disclosures; it does not offer a sign-in or public registration service.</p>
+  </section>
+  <section lang="ko">
+    <h2>서비스 소개</h2>
+    <p>ADS는 운영자 본인의 블로그 콘텐츠 작성·관리·발행을 지원하는 개인 자동화 도구입니다. Google OAuth 인증과 Blogger API를 이용해 허용된 블로그 및 게시물을 관리합니다. 이 공개 페이지에서는 서비스 소개와 개인정보처리방침을 제공하며, 로그인이나 회원가입을 받지 않습니다.</p>
+    <p><a href="https://jimelez.github.io/gitopen/privacy.html">개인정보처리방침 보기</a></p>
+  </section>
+  <footer>
+    <p class="muted">Project information: <a href="https://github.com/Jimelez/gitopen">Jimelez / gitopen</a></p>
+  </footer>
+</main>
+</body>
+</html>
